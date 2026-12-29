@@ -4,6 +4,15 @@
 
 ---
 
+## 🗺️ Interactive Research & Engineering Map
+*Click the diagram below to explore the live interactive network (filter by PhD / Industry / Startup, hover edges, or take the guided tour):*
+
+[![Explore Interactive Knowledge Network](https://raw.githubusercontent.com/MohammadKhademi-Eng/Industrial-Optimization-Portfolio/main/knowledge-network.png)](https://mohammadkhademi-eng.github.io/knowledge-network/)
+
+> **[Launch Live Interactive Knowledge Network →](https://mohammadkhademi-eng.github.io/knowledge-network/)**
+
+---
+
 ## 🚀 Featured Project: MADO & MADO-X (Prescriptive Digital Twins & Safe Supervisory Control)
 *Accepted at the 23rd IFAC World Congress 2026 • Under Review at Simulation Modelling Practice and Theory (Elsevier) • Submitted to 13th IFAC SAFEPROCESS 2027*
 
