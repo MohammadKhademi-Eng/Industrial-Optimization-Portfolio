@@ -1,4 +1,4 @@
-# MADO-X: Resilient CPPS Validation & EU AI Act Compliance
+# MADO-X: Resilient CPPS Validation & Audit Logging
 
 This module contains the empirical validation data, automated audit logs, and performance visualizations for the **MADO-X** sovereign neuro-symbolic edge-AI framework.
 
@@ -8,5 +8,5 @@ This module contains the empirical validation data, automated audit logs, and pe
 * **Run 2 (M_2 & M_3 Gridlock):** 135 Parts | 57.24% OEE | $6,150.00 Profit
 * **Run 3 (Upstream Noise):** 149 Parts | 57.48% OEE | $6,810.00 Profit
 
-## 📜 Regulatory Compliance
-Generated audit logs in `audit_logs/` satisfy **Articles 12 & 13 of the 2026 EU AI Act** for automated record-keeping and algorithmic transparency.
+## 📜 Regulatory Alignment
+Generated audit logs in `audit_logs/` are **designed to support Articles 12 & 13 of the 2026 EU AI Act** for automated record-keeping and algorithmic transparency.
