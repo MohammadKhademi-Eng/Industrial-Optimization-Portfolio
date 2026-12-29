@@ -6,7 +6,8 @@
 
 > **Author:** Mohammad Khademi | Dual M.Sc. Research Engineer  
 > **Institution:** University of Genoa, Italy  
-> **Core Focus:** Industry 5.0, Sovereign Edge-AI, Stochastic Discrete-Event Simulation, & EU AI Act Compliance.
+> **Core Focus:**  Industry 5.0, Sovereign Edge AI, Stochastic Discrete Event Simulation, & Human-Oversight / Audit-Trail Design.
+
 
 ---
 
@@ -17,7 +18,7 @@
 | **Throughput ($f_1$)** | ~40 parts/hr | Up to 254.84 parts/hr | **Maximized** | ✅ Verified |
 | **Specific Energy ($f_2$)** | ~0.230 kWh/p | Peak 0.229 kWh/p | **0.0747 kWh/part** | ✅ Minimized |
 | **Lyapunov Stability ($\dot{V}$)** | Stable ($\le 0$) | Controlled Transient | $\dot{V} \le 0$ Recovery | ✅ Guaranteed |
-| **Regulatory Audit** | Real-time TX | Event-Driven Logging | Immutable JSONL | **Articles 12–14 Compliant** |
+| **Regulatory Audit** | Real-time TX | Event-Driven Logging | Append-only JSONL | Designed for Art. 12–14 Support |
 
 ---
 
